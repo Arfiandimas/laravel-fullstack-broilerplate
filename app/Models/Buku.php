@@ -12,9 +12,4 @@ class Buku extends Model
     use HasFactory, SoftDeletes;
     
     protected $guarded = ['id'];
-
-    public function transaksiPeminjaman(): HasMany
-    {
-        return $this->hasMany(TransaksiPeminjaman::class, 'buku_id', 'id');
-    }
 }
